@@ -1,0 +1,17 @@
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\bin\Debug\net9.0-windows\FoodOrderingClient.exe
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\bin\Debug\net9.0-windows\FoodOrderingClient.deps.json
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\bin\Debug\net9.0-windows\FoodOrderingClient.runtimeconfig.json
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\bin\Debug\net9.0-windows\FoodOrderingClient.dll
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\bin\Debug\net9.0-windows\FoodOrderingClient.pdb
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\obj\Debug\net9.0-windows\FoodOrderingClient.GeneratedMSBuildEditorConfig.editorconfig
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\obj\Debug\net9.0-windows\FoodOrderingClient.AssemblyInfoInputs.cache
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\obj\Debug\net9.0-windows\FoodOrderingClient.AssemblyInfo.cs
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\obj\Debug\net9.0-windows\FoodOrderingClient.csproj.CoreCompileInputs.cache
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\obj\Debug\net9.0-windows\FoodOrderingClient.dll
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\obj\Debug\net9.0-windows\refint\FoodOrderingClient.dll
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\obj\Debug\net9.0-windows\FoodOrderingClient.pdb
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\obj\Debug\net9.0-windows\FoodOrderingClient.genruntimeconfig.cache
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\obj\Debug\net9.0-windows\ref\FoodOrderingClient.dll
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\obj\Debug\net9.0-windows\FoodOrderingClient.ClientForm.resources
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\obj\Debug\net9.0-windows\FoodOrderingClient.LoginForm.resources
+D:\Down\FoodOrderingSystem_NP\FoodOrderingFixed\Client\obj\Debug\net9.0-windows\FoodOrderingClient.csproj.GenerateResource.cache
