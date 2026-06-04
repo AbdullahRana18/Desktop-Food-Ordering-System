@@ -1,5 +1,5 @@
 # 🍔 Advanced Network Food Ordering System
-**Network Programming Project | Faiza Sohail (65560) & Areeba Asghar (65532)**
+**Network Programming Project **
 
 ---
 
@@ -136,6 +136,5 @@ CLIENT 3 ──────┘                       ├── FIFO Order Queue
 ---
 
 ## 👩‍💻 Made By
-- **Faiza Sohail** — 65560
-- **Areeba Asghar** — 65532
+- **ABDULLAH** 
 - **Course:** Network Programming
